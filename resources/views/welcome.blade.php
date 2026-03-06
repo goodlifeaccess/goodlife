@@ -52,7 +52,16 @@
                 <img src="images/brands/Bodycology.png">
             </li>
             <li>
-                <img src="images/brands/Cantu.webp">
+                <img src="images/brands/Cantu.jpg">
+            </li>
+            <li>
+                <img src="images/brands/allso.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/majesty.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/palmer.jpeg">
             </li>
             <li>
                 <img src="images/brands/Cerave.jpg">
@@ -104,6 +113,7 @@
             <li>
                 <img src="images/brands/Zwitsal.jpg">
             </li>
+           
 
         </ul>
     </section>
@@ -271,7 +281,7 @@
 
         $branchesMob = [
             [
-                'name' => 'Head Office',
+                'name' => 'Rwandex , NARD House',
                 'address' => 'Sonatube, Kicukiro',
                 'phone' => '+250 791 232 266 (Reception)',
                 'email' => 'info@goodlife.rw'
@@ -292,7 +302,7 @@
                 'email' => 'mundipharma@goodlife.rw',
             ],
             [
-                'name' => 'EZA Kisimenti ',
+                'name' => 'Kisimenti',
                 'address' => 'Kisimenti, 19 KG 1 Ave',
                 'phone' => '+250 781 661 716',
                 'email' => 'ezapharma@goodlife.rw',

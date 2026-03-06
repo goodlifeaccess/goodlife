@@ -14,7 +14,7 @@ class BranchController extends Controller
     {
         return [
             [
-                'name' => 'Head Office',
+                'name' => 'Rwandex , NARD House',
                 'address' => 'Sonatube, Kicukiro',
                 'phone' => '+250 791 232 266 (Reception)',
                 'email' => 'info@goodlife.rw',
@@ -35,12 +35,12 @@ class BranchController extends Controller
             ],
 
             [
-                'name' => 'EZA Kisimenti',
+                'name' => 'Kisimenti',
                 'address' => 'Kisimenti, 19 KG 1 Ave',
                 'phone' => '+250 781 661 716',
                 'email' => 'ezapharma@goodlife.rw',
                 'map' => 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.4831741912285!2d30.105513324725987!3d-1.9603755980218724!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dca7e90a7ee7f3%3A0xc5de66f954a843ad!2sGoodlife%20Health%20%26%20Beauty%20-%20Kisimenti%20branch!5e0!3m2!1sen!2srw!4v1718315191616!5m2!1sen!2srw',
-                'image' => 'ezaa.jpg'
+                'image' => 'kisimenti.jpeg'
             ],
             [
                 'name' => 'Town M Peace',
@@ -86,7 +86,7 @@ class BranchController extends Controller
 
             ],
             [
-                'name' => 'Technipharma Kimironko',
+                'name' => 'Kimironko',
                 'address' => 'Kimironko, across Igihozo Supermarket',
                 'phone' => '+250 787 934 551 (Pharmacy & Frontshop)',
                 'email' => 'technipharma2@goodlife.rw',
@@ -148,7 +148,15 @@ class BranchController extends Controller
                 'email' => 'info@goodlife.rw',
                 'map' => 'https://www.google.com/maps?sca_esv=b3bdd2799adcbf4d&rlz=1CDGOYI_enRW1063RW1063&hl=en-US&output=search&q=google+map+link+of+legacy+clinics&source=lnms&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZMLQ4RPdPjLPmOakFCN7X8CAEObRY5nUC_4-eAKPRM9eMDLjKEazBDjZDj46kXQemETLeen53kF_GRn6RqI43d2TmcAeYqzES_DglVaCrNyH_5wQ_jpuxO7xvPWbabZ-kyTpsSayyxEStSAbuYni26bOMp3KYHHGcSS6zKroTdmwFsV7dceWvihpn_r99JfJ_UL_kyA&entry=mc&ved=1t:200715&ictx=111',
                 'image' => 'Goodlife15.jpeg'
-            ]
+             ],
+             [
+                'name' => 'Kimihurura (Kigali Heights)',
+                'address' => 'KG 541 St, Kigali',
+                'phone' => '+250795194961',
+                'email' => 'info@goodlife.rw',
+                'map' => 'https://www.google.com/maps?q=KG+541+St,+Kigali',
+                'image' => 'Kimihurura.jpeg'
+            ],
         ];
     }
 

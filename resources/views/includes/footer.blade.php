@@ -11,7 +11,7 @@
 <img src="{{asset('images/logos/New-logo.jpg')}}" alt="logo" style="width: 100px; ">
 
 </h2>
-<p>Rwanda’s largest pharmacy chain, we operate 13 locations and are the 
+<p>Rwanda’s largest pharmacy chain, we operate 15 locations and are the 
 first multi-city pharmacy chain in Rwanda</p>
 <ul class="ftco-footer-social list-unstyled mt-5">
 <li class="ftco-animate"><a href="https://x.com/goodliferwanda" target="_blank"><span class="fa fa-twitter"></span></a></li>
