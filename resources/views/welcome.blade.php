@@ -692,6 +692,24 @@
             <li><img src="images/partners/urwego.jpeg"></li>
         </ul>
     </section>
+
+    <!-- Partner Ordering CTA Section -->
+    <section class="ftco-section ftco-no-pt ftco-no-pb" style="background-color: #0070C0;">
+        <div class="container py-5">
+            <div class="row justify-content-center align-items-center text-center">
+                <div class="col-md-10">
+                    <h2 class="mb-3" style="color: white; font-weight: bold;">Order Conveniently Online!</h2>
+                    <p class="mb-4" style="color: rgba(255, 255, 255, 0.9); font-size: 1.1rem;">
+                        You can now get your favorite health and beauty products delivered straight to your door. Order online via our trusted partners: <strong>Vuba Vuba</strong> and <strong>Harakameds</strong>.
+                    </p>
+                    <!-- <div class="d-flex justify-content-center gap-3 flex-wrap">
+                        <a href="https://vubavuba.rw" target="_blank" class="btn btn-white btn-outline-white px-4 py-3 mx-2" style="border: 2px solid white; color: white;">Order via Vuba Vuba</a>
+                        <a href="#" target="_blank" class="btn btn-white btn-outline-white px-4 py-3 mx-2" style="border: 2px solid white; color: white;">Order via Harakameds</a>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </section>
     <section class="ftco-section contact-section" id="contact-section">
         <div class="container">
             <div class="row justify-content-center mb-5 pb-3">
