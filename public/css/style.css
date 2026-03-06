@@ -85,7 +85,12 @@
   width: 240px;
   padding: 10px 20px; 
   height: 100px;
+  object-fit: contain;
   display: block; 
+}
+
+.partner-brand img {
+  height: 130px;
 }
 .card-title{
   font-size: 30px;

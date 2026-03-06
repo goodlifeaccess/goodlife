@@ -26,7 +26,15 @@
         </div>
     </section>
 
-    <section class="slider-brands">
+    <section class="slider-brands pb-4 pt-5">
+        <div class="container">
+            <div class="row justify-content-center mb-2">
+                <div class="col-md-8 text-center heading-section ftco-animate">
+                    <h2 class="mb-4">Brands</h2>
+                    <p>Trusted by leading healthcare and beauty brands worldwide.</p>
+                </div>
+            </div>
+        </div>
         <ul class="brand">
             <li>
                 <img src="images/brands/Sensodyne.jpeg">
@@ -53,6 +61,42 @@
             </li>
             <li>
                 <img src="images/brands/Cantu.jpg">
+            </li>
+             <li>
+                <img src="images/brands/new/beautylux.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/new/geisha.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/new/goodstuff.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/new/hemani.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/new/jergens.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/new/kedley.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/new/luron.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/new/ors.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/new/st.ives.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/new/tayas.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/new/xpel.jpeg">
+            </li>
+            <li>
+                <img src="images/brands/new/zuri.jpeg">
             </li>
             <li>
                 <img src="images/brands/allso.jpeg">
@@ -96,6 +140,7 @@
             <li>
                 <img src="images/brands/Prosmile.jpeg">
             </li>
+            
             <li>
                 <img src="images/brands/Sebamed.png">
             </li>
@@ -113,6 +158,7 @@
             <li>
                 <img src="images/brands/Zwitsal.jpg">
             </li>
+           
            
 
         </ul>
@@ -619,8 +665,32 @@
             </div>
         </div>
     </section>
-    <section class="bg-light py-3 py-md-5 py-xl-8">
-
+    <section class="slider-brands pb-4 pt-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center mb-2">
+                <div class="col-md-8 text-center heading-section ftco-animate">
+                    <h2 class="mb-4">Our Partners</h2>
+                </div>
+            </div>
+        </div>
+        <ul class="brand partner-brand">
+            <li><img src="images/partners/alight.jpeg"></li>
+            <li><img src="images/partners/britan.jpeg"></li>
+            <li><img src="images/partners/eden.jpeg"></li>
+            <li><img src="images/partners/equity.jpeg"></li>
+            <li><img src="images/partners/henner.jpeg"></li>
+            <li><img src="images/partners/itm.jpeg"></li>
+            <li><img src="images/partners/mmi.jpeg"></li>
+            <li><img src="images/partners/netis.jpeg"></li>
+            <li><img src="images/partners/oldmatual.jpeg"></li>
+            <li><img src="images/partners/partners.jpeg"></li>
+            <li><img src="images/partners/prime.jpeg"></li>
+            <li><img src="images/partners/r.jpeg"></li>
+            <li><img src="images/partners/radius.jpeg"></li>
+            <li><img src="images/partners/rssb.jpeg"></li>
+            <li><img src="images/partners/sanlam.jpeg"></li>
+            <li><img src="images/partners/urwego.jpeg"></li>
+        </ul>
     </section>
     <section class="ftco-section contact-section" id="contact-section">
         <div class="container">
@@ -698,11 +768,12 @@
 
     <script>
         document.addEventListener('DOMContentLoaded', function () {
-            const brandList = document.querySelector('.brand');
-            const clones = brandList.innerHTML;
-            brandList.innerHTML += clones;
+            const brandLists = document.querySelectorAll('.brand');
+            brandLists.forEach(function(brandList) {
+                const clones = brandList.innerHTML;
+                brandList.innerHTML += clones;
+            });
         });
-
     </script>
     </body>
 
