@@ -96,6 +96,7 @@ info@goodlife.rw</span></a></p>
 </div>
 </div>
 </section>
+@include('includes.order-online')
 @include('includes.footer')
 
 </body>

@@ -101,8 +101,11 @@
 
         </section>
 
+    @include('includes.order-online')
+
+    @include('includes.footer')
+
     </body>
 
     </html>
-    @include('includes.footer')
 @endsection

@@ -92,6 +92,7 @@
 
         <div style="margin-bottom: 80px;"></div>
 
+        @include('includes.order-online')
         @include('includes.footer')
 
     </body>

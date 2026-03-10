@@ -191,7 +191,7 @@
             </div>
         </div>
     </section>
-    <section class="ftco-intro img" style="background-image: url('images/RANGA Visuals(15).jpg');">
+    <section class="ftco-intro img" style="background-image: url('images/ranga.jpeg');">
         <div class="overlay"></div>
         <div class="container">
             <div class="row justify-content-center">
@@ -674,42 +674,34 @@
             </div>
         </div>
         <ul class="brand partner-brand">
-            <li><img src="images/partners/alight.jpeg"></li>
-            <li><img src="images/partners/britan.jpeg"></li>
-            <li><img src="images/partners/eden.jpeg"></li>
-            <li><img src="images/partners/equity.jpeg"></li>
-            <li><img src="images/partners/henner.jpeg"></li>
-            <li><img src="images/partners/itm.jpeg"></li>
-            <li><img src="images/partners/mmi.jpeg"></li>
-            <li><img src="images/partners/netis.jpeg"></li>
-            <li><img src="images/partners/oldmatual.jpeg"></li>
-            <li><img src="images/partners/partners.jpeg"></li>
-            <li><img src="images/partners/prime.jpeg"></li>
-            <li><img src="images/partners/r.jpeg"></li>
-            <li><img src="images/partners/radius.jpeg"></li>
-            <li><img src="images/partners/rssb.jpeg"></li>
-            <li><img src="images/partners/sanlam.jpeg"></li>
-            <li><img src="images/partners/urwego.jpeg"></li>
+            <li><img src="images/partners/alight.jpeg" alt="Alight"></li>
+            <li><img src="images/partners/britan.jpeg" alt="Britam"></li>
+            <li><img src="images/partners/eden.jpeg" alt="Eden Care"></li>
+            <li><img src="images/partners/equity.jpeg" alt="Equity"></li>
+            <li><img src="images/partners/henner.jpeg" alt="Henner"></li>
+            <li><img src="images/partners/itm.jpeg" alt="ITM"></li>
+            <li><img src="images/partners/mmi.jpeg" alt="MMI"></li>
+            <li><img src="images/partners/netis.jpeg" alt="Netis"></li>
+            <li><img src="images/partners/oldmatual.jpeg" alt="Old Mutual"></li>
+            <li><img src="images/partners/partners.jpeg" alt="Partners In Health"></li>
+            <li><img src="images/partners/prime.jpeg" alt="Prime Insurance"></li>
+            <li><img src="images/partners/r.jpeg" alt="Radiant"></li>
+            <li><img src="images/partners/radius.jpeg" alt="Radius"></li>
+            <li><img src="images/partners/rssb.jpeg" alt="RSSB"></li>
+            <li><img src="images/partners/sanlam.jpeg" alt="Sanlam"></li>
+            <li><img src="images/partners/urwego.jpeg" alt="Urwego Bank"></li>
+            <li><img src="images/partners/unyax.jpeg" alt="Unyax"></li>
+            <li><img src="images/partners/singita.jpeg" alt="Singita"></li>
+            <li><img src="images/partners/cigna.jpeg" alt="Cigna"></li>
+            <li><img src="images/partners/rwandaevents.jpeg" alt="Rwanda Events"></li>
+            <li><img src="images/partners/sonatubes.jpeg" alt="Rwanda Events"></li>
+            <li><img src="images/partners/magerwa.jpeg" alt="Magerwa"></li>
+            <li><img src="images/partners/pwc.jpeg" alt="PwC"></li>
+            <li><img src="images/partners/psf.jpeg" alt="PSF"></li>
         </ul>
     </section>
 
-    <!-- Partner Ordering CTA Section -->
-    <section class="ftco-section ftco-no-pt ftco-no-pb" style="background-color: #0070C0;">
-        <div class="container py-5">
-            <div class="row justify-content-center align-items-center text-center">
-                <div class="col-md-10">
-                    <h2 class="mb-3" style="color: white; font-weight: bold;">Order Conveniently Online!</h2>
-                    <p class="mb-4" style="color: rgba(255, 255, 255, 0.9); font-size: 1.1rem;">
-                        You can now get your favorite health and beauty products delivered straight to your door. Order online via our trusted partners: <strong>Vuba Vuba</strong> and <strong>Harakameds</strong>.
-                    </p>
-                    <!-- <div class="d-flex justify-content-center gap-3 flex-wrap">
-                        <a href="https://vubavuba.rw" target="_blank" class="btn btn-white btn-outline-white px-4 py-3 mx-2" style="border: 2px solid white; color: white;">Order via Vuba Vuba</a>
-                        <a href="#" target="_blank" class="btn btn-white btn-outline-white px-4 py-3 mx-2" style="border: 2px solid white; color: white;">Order via Harakameds</a>
-                    </div> -->
-                </div>
-            </div>
-        </div>
-    </section>
+    @include('includes.order-online')
     <section class="ftco-section contact-section" id="contact-section">
         <div class="container">
             <div class="row justify-content-center mb-5 pb-3">

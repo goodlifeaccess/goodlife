@@ -156,6 +156,7 @@
       </div>
   </section>
 
+  @include('includes.order-online')
   @include('includes.footer')
 
   </body>

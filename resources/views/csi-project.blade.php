@@ -179,6 +179,7 @@ $freescreeningImg= [
  
                   @endforeach
 </div>
+@include('includes.order-online')
 @include('includes.footer')
 
 </body>
