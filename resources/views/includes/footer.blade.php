@@ -1,6 +1,80 @@
-<a href="https://api.whatsapp.com/send?phone=+250791232150&text=Hello%20Goodlife" class="float" target="_blank">
-<i class="fa fa-whatsapp my-float"></i>
-</a>
+<!-- Sticky action buttons -->
+<div class="sticky-actions">
+    <button type="button" class="sticky-btn sticky-btn-order" id="orderOnlineStickyBtn" title="Order Online" aria-label="Order Online">
+        <i class="fa fa-shopping-bag sticky-btn-icon"></i>
+        <span class="sticky-btn-text">Order Online</span>
+    </button>
+    <a href="https://api.whatsapp.com/send?phone=+250791232150&text=Hello%20Goodlife" class="float" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+        <i class="fa fa-whatsapp my-float"></i>
+    </a>
+</div>
+
+<!-- Order Online popup modal -->
+<div class="modal fade" id="orderOnlineModal" tabindex="-1" role="dialog" aria-labelledby="orderOnlineModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="orderOnlineModalLabel">Order Online</h5>
+                <button type="button" class="close order-online-modal-close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body text-center py-4">
+                <p class="text-muted mb-4">Get your health and beauty products delivered. Choose a partner:</p>
+                <div class="row g-3 justify-content-center">
+                    <div class="col-6 col-md-4">
+                        <a href="https://www.vubavuba.rw/" target="_blank" rel="noopener noreferrer" class="order-online-modal-card">
+                            <div class="order-online-modal-logo">
+                                <img src="{{ asset('images/partners/vubavuba.png') }}" alt="Vuba Vuba">
+                            </div>
+                            <span class="order-online-modal-label">Vuba Vuba</span>
+                        </a>
+                    </div>
+                    <div class="col-6 col-md-4">
+                        <div class="order-online-modal-card">
+                            <div class="order-online-modal-logo">
+                                <img src="{{ asset('images/partners/haraka.png') }}" alt="Harakameds">
+                            </div>
+                            <span class="order-online-modal-label">Harakameds</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    var btn = document.getElementById('orderOnlineStickyBtn');
+    var modalEl = document.getElementById('orderOnlineModal');
+    if (btn && modalEl) {
+        btn.addEventListener('click', function() {
+            if (typeof jQuery !== 'undefined' && jQuery(modalEl).modal) {
+                jQuery('#orderOnlineModal').modal('show');
+            } else {
+                modalEl.classList.add('show');
+                modalEl.style.display = 'block';
+                document.body.classList.add('modal-open');
+                var backdrop = document.createElement('div');
+                backdrop.className = 'modal-backdrop fade show';
+                backdrop.id = 'orderOnlineModalBackdrop';
+                document.body.appendChild(backdrop);
+                function closeModal() {
+                    modalEl.classList.remove('show');
+                    modalEl.style.display = 'none';
+                    document.body.classList.remove('modal-open');
+                    var b = document.getElementById('orderOnlineModalBackdrop');
+                    if (b) b.remove();
+                }
+                backdrop.addEventListener('click', closeModal);
+                var closeBtn = modalEl.querySelector('.order-online-modal-close');
+                if (closeBtn) closeBtn.addEventListener('click', closeModal);
+            }
+        });
+    }
+});
+</script>
+
 <footer class="ftco-footer ftco-section img" style="">
 <div class="overlay"></div>
 <div class="container-fluid px-md-5">
