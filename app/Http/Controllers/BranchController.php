@@ -157,6 +157,14 @@ class BranchController extends Controller
                 'map' => 'https://www.google.com/maps?q=KG+541+St,+Kigali',
                 'image' => 'Kimihurura.jpeg'
             ],
+            [
+                'name' => 'Polyfam',
+                'address' => 'KG 177 St, Remera',
+                'phone' => '+250 780 358 836',
+                'email' => 'info@goodlife.rw',
+                'map' => 'https://www.google.com/maps?q=KG+177+St,+Remera,+Kigali',
+                'image' => 'Polyfam.jpeg'
+            ],
         ];
     }
 

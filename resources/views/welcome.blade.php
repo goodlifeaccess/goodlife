@@ -11,16 +11,16 @@
         <div class="main-container ">
             <div class="row no-gutters slider-text js-fullheight align-items-center justify-content-start"
                 data-scrollax-parent="true">
-                <div class="col-md-6 pt-5 ftco-animate">
-                    <div class="mt-5">
+                <div class="col-md-6 pt-5 ftco-animate " >
+                    <div class="mt-5" >
                         <span class="subheading" style="color:#fff; font-weight:bold">Goodlife “Look Good, Feel good, Pay
                             Less!”</span>
-                        <h2 class="mb-4" style="color:white; font-weight:bold">Retail Health and Personal Care Products.
+                        <h2 class="mb-4" style="color:white; font-weight:bold; text-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);">Retail Health and Personal Care Products.
                         </h2>
-                        <p class="mb-4" style="color:white;">Goodlife Health and Beauty is a leading retail, pharmaceutical
+                        <p class="mb-4" style="color:white; text-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.5);">Goodlife Health and Beauty is a leading retail, pharmaceutical
                             and cosmetic group in Rwanda.</p>
+                            </div>
                         <p><a href="/branches" class="btn btn-primary py-3 px-4">Visit our branches</a></p>
-                    </div>
                 </div>
             </div>
         </div>
@@ -440,7 +440,7 @@
 
 
     @endphp
-    <section class="ftco-facts img ftco-counter" style="background-image: url(images/RANGA14.jpg);">
+    <section class="ftco-facts img ftco-counter" style="background-image: url(images/hugo_imagesALAN7632.jpg);">
         <div class="overlay"></div>
         <div class="container">
             <div class="row d-flex align-items-center">

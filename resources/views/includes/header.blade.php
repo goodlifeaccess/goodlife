@@ -7,24 +7,6 @@
         color: white;
     }
 
-    /* Sticky Navigation Styles */
-    .sticky-nav {
-        position: fixed;
-        top: 0;
-        left: 0;
-        right: 0;
-        z-index: 1000;
-        width: 100%;
-        transition: all 0.3s ease;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-    }
-
-    /* Add padding to body when nav is sticky to prevent content jump */
-    body.has-sticky-nav {
-        padding-top: 80px;
-        /* Adjust this value based on your navbar height */
-    }
-
     .top-bar a {
         color: white;
         text-decoration: none;
@@ -43,8 +25,22 @@
         margin-right: 0.5rem;
     }
 
-    .email-text {
-        text-transform: lowercase;
+    /* Sticky Navigation Styles */
+    .sticky-nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        width: 100%;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Add padding to body when nav is sticky to prevent content jump */
+    body.has-sticky-nav {
+        padding-top: 80px;
+        /* Adjust this value based on your navbar height */
     }
 
     /* Main Navbar Styles */
@@ -186,37 +182,12 @@
 </style>
 
 <!-- Top Bar -->
-<div class=" bg-[#2356] top py-1">
+<div class="top-bar py-1">
     <div class="container">
-        <div class="row no-gutters d-flex align-items-start align-items-center px-md-0">
-            <div class="col-lg-12 d-block">
-                <div class="row d-flex">
-                    <div class="col-md-12 pr-4 d-flex topper align-items-center justify-content-center ">
-                        <div class="col-md-3 pr-4 d-flex topper align-items-center">
-                            <div class="icon mr-2 d-flex justify-content-center align-items-center"><span
-                                    class="icon-mail"></span></div>
-                            <!-- <span class="text"><a href="mail:to=info@goodlife.rw">
-        info@goodlife.rw
-    </a></span> -->
-                        </div>
-
-                    </div>
-                    <div class="icon mr-2 d-flex justify-content-center align-items-center ">
-                        <span class="text mr-2 ">Call us on Tel:<a href=""> +250 791 232 266 </a></span>
-                        <span class="text mr-2">Email:<a href="mail:to=info@goodlife.rw"
-                                style="text-transform: lowercase;">
-                                info@goodlife.rw
-                            </a></span>
-                    </div>
-                    <div class="col-md-3 pr-4 d-flex topper align-items-center">
-                        <div class="icon mr-2 d-flex justify-content-center align-items-center"><span
-                                class="icon-mail"></span></div>
-                        <!-- <span class="text"><a href="mail:to=info@goodlife.rw">
-        info@goodlife.rw
-    </a></span> -->
-                    </div>
-
-                </div>
+        <div class="row no-gutters d-flex align-items-center justify-content-center px-md-0">
+            <div class="col-12 d-flex justify-content-center align-items-center flex-wrap">
+                <span class="text mr-2">Call us on Tel: <a href="tel:+250791232266">+250 791 232 266</a></span>
+                <span class="text mr-2">Email: <a href="mailto:info@goodlife.rw" style="text-transform: lowercase;">info@goodlife.rw</a></span>
             </div>
         </div>
     </div>
