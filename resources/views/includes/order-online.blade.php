@@ -20,12 +20,12 @@
                 </a>
             </div>
             <div class="col-6 col-md-3 mb-3">
-                <div class="order-partner-card">
+                <a href="https://harakameds.com/stores/goodlife-kisimenti" target="_blank" rel="noopener noreferrer" class="order-partner-card">
                     <div class="order-partner-logo">
                         <img src="{{ asset('images/partners/haraka.png') }}" alt="Harakameds">
                     </div>
                     <span class="order-partner-label">Order via Harakameds</span>
-                </div>
+                </a>
             </div>
         </div>
     </div>

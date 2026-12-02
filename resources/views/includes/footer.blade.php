@@ -31,12 +31,12 @@
                         </a>
                     </div>
                     <div class="col-6 col-md-4">
-                        <div class="order-online-modal-card">
+                        <a href="https://harakameds.com/stores/goodlife-kisimenti" target="_blank" rel="noopener noreferrer" class="order-online-modal-card">
                             <div class="order-online-modal-logo">
                                 <img src="{{ asset('images/partners/haraka.png') }}" alt="Harakameds">
                             </div>
                             <span class="order-online-modal-label">Harakameds</span>
-                        </div>
+                        </a>
                     </div>
                 </div>
             </div>
