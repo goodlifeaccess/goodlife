@@ -165,6 +165,14 @@ class BranchController extends Controller
                 'map' => 'https://www.google.com/maps?q=KG+177+St,+Remera,+Kigali',
                 'image' => 'Polyfam.jpeg'
             ],
+            [
+                'name' => 'Ejo Heza',
+                'address' => '3 KG 636 St, Kigali',
+                'phone' => '+250 780 358 836',
+                'email' => 'info@goodlife.rw',
+                'map' => 'https://maps.google.com/maps?q=3+KG+636+St,+Kigali&output=embed',
+                'image' => 'ejoheza.jpeg'
+            ],
         ];
     }
 
